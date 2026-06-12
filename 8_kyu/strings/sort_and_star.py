@@ -1,0 +1,17 @@
+"""
+You will be given a list of strings. You must sort it alphabetically (case-sensitive, and based on the ASCII values of the chars) and then return the first value.
+
+The returned value must be a string, and have "***" between each of its letters.
+
+You should not remove or add elements from/to the array.
+
+"""
+
+
+def two_sort(string):
+    sorted_list = sorted(string)
+    print(sorted_list)
+
+    res = sorted_list[0]
+
+    return ("***".join(res))
